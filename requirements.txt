@@ -4,3 +4,10 @@ sentence-transformers
 chromadb
 langchain-text-splitters
 pypdf
+
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
